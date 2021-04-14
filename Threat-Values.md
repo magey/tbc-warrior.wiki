@@ -16,22 +16,36 @@ Spell threat values testing available [here](https://docs.google.com/spreadsheet
 
 Spell|Rank|Threat|Multiplier
 :---:|:---:|:---:|:---:
+Devastate|3|100+301**|
 Devastate|2|100+261*|
 Devastate|1|100+261*|
+Shield Slam|6|304|
+Shield Slam|5|278|
 Shield Slam|4|254|
+Revenge|8|200|
 Revenge|6|175|
+Heroic Strike|10|193|
 Heroic Strike|9|173|
+Thunder Clap|7|0|1.75
 Thunder Clap|6|0|1.75
+Cleave|6|125|
 Cleave|5|100|
+Shield Bash|4|191|1.5
 Shield Bash|3|156|1.5
+Battle Shout|8|70|
 Battle Shout|7|60|
+Demoralizing Shout|7|60|
 Demoralizing Shout|5|43|
+Commanding Shout|1|68|
+Sunder Armor|6|301|
 Sunder Armor|5|261|
 Disarm||99|
+Hamstring|4|167|1.25
 Hamstring|3|135|1.25
 Overpower|4|0|0.75
 
 *Assumes highest rank of Sunder Armor known is Rank 5
+**Assumes highest rank of Sunder Armor known is Rank 6
 
 ### Devastate
 
