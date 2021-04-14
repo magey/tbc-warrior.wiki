@@ -12,61 +12,66 @@ This page is specific to Burning Crusade Classic (BCC) Warrior Threat Mechanics.
 
 
 ## Threat Values
-Spell threat values testing available [here](https://docs.google.com/spreadsheets/d/19uCf8i6jhHSA3gmTkOoa3d9_RhrIEbvT7QP4q0wRBUo/edit?usp=sharing). Values were tested on bcc beta patch version 2.5.1.38169 with threat API macro `/run local _,_,_,_,t=UnitDetailedThreatSituation("player","target") if t then DEFAULT_CHAT_FRAME:AddMessage(t) else DEFAULT_CHAT_FRAME:AddMessage("No threat") end` to dump between abilities. Several abilities have threat multipliers ('Multiplier' below) on the damage they do in addition to additive (sometimes called 'Innate Threat' in other sources, 'Threat' below) bonus threat. Abilities whose threat mechanics were changed or are new in BCC compared to Classic are Devastate (new), Revenge (changed), and Thunder Clap (changed).
+Spell threat values testing available [**here**](https://docs.google.com/spreadsheets/d/19uCf8i6jhHSA3gmTkOoa3d9_RhrIEbvT7QP4q0wRBUo/edit?usp=sharing). Values were tested on bcc beta patch version 2.5.1.38169 for level 60 testing and 2.5.1.38285 for level 70 testing with threat API macro `/run local _,_,_,_,t=UnitDetailedThreatSituation("player","target") if t then DEFAULT_CHAT_FRAME:AddMessage(t) else DEFAULT_CHAT_FRAME:AddMessage("No threat") end` to dump between abilities. 
+
+Several abilities have threat multipliers ('Multiplier' below) on the damage they do in addition to additive (sometimes called 'Innate Threat' in other sources, 'Threat' below) bonus threat. Abilities whose threat mechanics were changed or are new in BCC compared to Classic are Devastate (new), Revenge (changed), and Thunder Clap (changed).
 
 Spell|Rank|Threat|Multiplier
 :---:|:---:|:---:|:---:
-Devastate|3|100+301**|
+Devastate|3|100+301.5**|
 Devastate|2|100+261*|
 Devastate|1|100+261*|
-Shield Slam|6|304|
+Shield Slam|6|305|
 Shield Slam|5|278|
 Shield Slam|4|254|
 Revenge|8|200|
 Revenge|6|175|
-Heroic Strike|10|193|
+Heroic Strike|10|194|
 Heroic Strike|9|173|
 Thunder Clap|7|0|1.75
 Thunder Clap|6|0|1.75
 Cleave|6|125|
 Cleave|5|100|
-Shield Bash|4|191|1.5
+Shield Bash|4|192|1.5
 Shield Bash|3|156|1.5
-Battle Shout|8|70|
+Battle Shout|8|69|
 Battle Shout|7|60|
-Demoralizing Shout|7|60|
-Demoralizing Shout|5|43|
+Demoralizing Shout|7|56|
+Demoralizing Shout|5|43.2|
 Commanding Shout|1|68|
-Sunder Armor|6|301|
+Sunder Armor|6|301.5|
 Sunder Armor|5|261|
 Disarm||99|
-Hamstring|4|167|1.25
+Hamstring|4|167.5|1.25
 Hamstring|3|135|1.25
 Overpower|4|0|0.75
 
 *Assumes highest rank of Sunder Armor known is Rank 5
+
 **Assumes highest rank of Sunder Armor known is Rank 6
 
 ### Devastate
 
-Devastate is the new 41-point talent in the Protection tree in The Burning Crusade. It deals a portion of weapon damage (50%) as an instant attack, does 100 bonus threat (confirmed for ranks 1 and 2; assumed for rank 3 - see [EJ reference](http://web.archive.org/web/20080917092333/http://elitistjerks.com/f31/t18771-protection_warrior_guide/) for similar rank 3 value), and casts the highest rank of Sunder Armor you know.
-* So long as the target is still building Sunder Armor stacks, the Sunder Armor that is applied also applies its threat as usual. In testing, this was rank 5 Sunder Armor for **+261** threat each Devastate.
+Devastate is the new 41-point talent in the Protection tree in The Burning Crusade. It deals a portion of weapon damage (50%) as an instant attack, does 100 bonus threat, and casts the highest rank of Sunder Armor you know.
+* So long as the target is still building Sunder Armor stacks, the Sunder Armor also applies its threat as usual. In testing, this was either rank 5 Sunder Armor for +261 threat or rank 6 Sunder Armor for +301.5 threat each cast of Devastate.
+* While Sunder Armor is still building stacks, weapons that can proc on-hit effects have two chances to proc on each cast of Devastate.
 * If the target already has Five sunder armor stacks, casting Devastate will refresh the duration of Sunder Armor but will not cause Sunder Armor threat.
-* If the target is under the effect of Improved Expose Armor (expose armor effect > sunder armor effect), Devastate can still be cast. It will deal damage and do its bonus threat (**+100**), but will not cast Sunder Armor or do any Sunder Armor threat.
+* If the target is under the effect of Improved Expose Armor (expose armor effect > sunder armor effect), Devastate can still be cast. It will deal damage and do its bonus threat (**+100**), but will not cast Sunder Armor nor do any Sunder Armor threat.
 
-At level 60, casting rank 2 Devastate into a target that has between zero and four Sunder Armor stacks will deal its damage plus (100+261=) **361** threat.
+At level 70, casting rank 3 Devastate into a target that has between zero and four Sunder Armor stacks will deal its damage plus (100+301.5=) **401.5** threat.
 
 ### Thunder Clap
 
 * Thunder Clap can now be used in Defensive Stance in addition to Battle Stance. 
 * Its threat multiplier was reduced from 2.25x to 1.75x.
-* Improved Thunder Clap damage (+100%) does not stack with the Tier 2.5 5-piece set bonus (+50%)
+* Improved Thunder Clap (+100% damage) does not stack with the Tier 2.5 5-piece set bonus (+50% damage)
 
 ### Revenge
 
 * Revenge has had its damage increased significantly (e.g. R6 Classic: 81 to 99 vs R6 BCC: 343 to 418)
 * Revenge no longer has a threat multiplier
 * Revenge has had its bonus threat reduced
+* Improved Revenge proc causes +20 bonus threat
 
 ### Tactical Mastery
 
