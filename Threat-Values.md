@@ -71,7 +71,7 @@ At level 70, casting rank 3 Devastate into a target that has between zero and fo
 * Revenge has had its damage increased significantly (e.g. R6 Classic: 81 to 99 vs R6 BCC: 343 to 418)
 * Revenge no longer has a threat multiplier
 * Revenge has had its bonus threat reduced
-* Improved Revenge proc causes +20 bonus threat
+* Improved Revenge stun proc causes +20 bonus threat (no bonus threat when immune to stun)
 
 ### Tactical Mastery
 
