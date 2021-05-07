@@ -43,11 +43,13 @@ Commanding Shout|1|68|
 Sunder Armor|6|301.5|
 Sunder Armor|5|261|
 Disarm||99|
+Execute|7|0|1.25
 Execute|5|0|1.25
 Whirlwind||0|1.25
 Hamstring|4|167.5|1.25
 Hamstring|3|135|1.25
 Overpower|4|0|0.75
+Mocking Blow|6|0|3.00
 Mocking Blow|5|0|3.00
 
 *Assumes highest rank of Sunder Armor known is Rank 6
