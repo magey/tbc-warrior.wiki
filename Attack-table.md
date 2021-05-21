@@ -3,6 +3,8 @@
 
 Everything we know so far about attack tables in Burning Crusade Classic (BCC). The basic assumption should be that mechanics are [identical to vanilla/classic](https://github.com/magey/classic-warrior/wiki/Attack-table) unless specifically noted here. All the information in this page is derived from testing done on the beta; you can see the results [here](https://github.com/magey/tbc-warrior/issues/1) and in other research issues.
 
+The outcome of a melee swing is handled as a [single random roll](https://wowwiki-archive.fandom.com/wiki/Talk:Attack_table?diff=prev&oldid=566045) on the server. The result of that roll is compared against the ranges of every possible outcome to determine which outcome has occurred. The entries in this wiki entry are laid out by their [order of precedence](https://wowwiki-archive.fandom.com/wiki/Attack_table?diff=prev&oldid=347969).
+
 **Note:** Weapon skill no longer exists as a stat you can gain from gear/racial passives, so there is no practical way to increase your weapon skill above your max value of `Level*5`. Additionally, the benefits it used to give to glancing blow damage have been normalized and in BCC your weapon skill is always capped at `Level*5` for the purposes of glancing blow damage.
 
 # Miss
