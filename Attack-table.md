@@ -164,15 +164,15 @@ If the target is a player:
     CritChance = AttackerCrit + (AttackerSkill - TargetDefense) * 0.04%
 ```
 
-Skill-diff-based crit suppression in table form:
+Skill-diff-based crit modifier in table form:
 
-ΔLevel|ΔSkill|Suppression
+ΔLevel|ΔSkill|Modifier
 :---:|:---:|:---:
 0|0|0.0%
 1|5|-1.0%
 2|10|-2.0%
 3|15|-3.0%
 
-Additionally, when fighting +3 level mobs there's a flat **1.8%** suppression placed on your total crit chance gained from auras. Auras in this context are talents such as Cruelty or Axe Specialization, gear that gives crit rating through `Equip:` effects, buffs that increase you crit rating or chance like Songflower Serenade or Leader of the Pack, and consumables such as Elixir of the Mongoose. It does not include crit gained indirectly through Agility, neither base Agility nor Agility from gear.
+Additionally, when fighting +3 level mobs there's a flat **-1.8%** suppression placed on your total crit chance gained from auras. Auras in this context are talents such as Cruelty or Axe Specialization, gear that gives crit rating through `Equip:` effects, buffs that increase you crit rating or chance like Songflower Serenade or Leader of the Pack, and consumables such as Elixir of the Mongoose. It does not include crit gained indirectly through Agility, neither base Agility nor Agility from gear.
 
-If you don't have any crit from auras you are not affected by this, but still affected by the 3% suppression due to skill/defense difference described in the table above. Realistically, you will most likely have at least 2% crit from auras through one of the sources mentioned above even while leveling past level 10 (think 2/5 Cruelty) and certainly at level 70, putting your total suppression against +3 level mobs at **4.8%**.
+If you don't have any crit from auras you are not affected by this, but still affected by the -3% modifier due to skill/defense difference described in the table above. Realistically, you will most likely have at least 2% crit from auras through one of the sources mentioned above even while leveling past level 10 (think 2/5 Cruelty) and certainly at level 70, putting your total crit modifier against +3 level mobs at **-4.8%**.
