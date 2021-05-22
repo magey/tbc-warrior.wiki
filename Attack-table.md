@@ -1,5 +1,16 @@
 ![UnderConstruction](https://user-images.githubusercontent.com/44882404/119238495-38834380-bb4b-11eb-9623-09d7b81b0f96.png)
 
+- [Preface](#preface)
+- [Miss](#miss)
+- [Dodge](#dodge)
+- [Parry](#parry)
+- [Expertise](#expertise)
+- [Glance](#glance)
+  * [Glance Chance](#1-a-nameglancechanceaglance-chance)
+  * [Glance damage penalty](#2-a-nameglancedamagepenaltyaglance-damage-penalty)
+- [Block](#block)
+- [Critical Strike](#critical-strike)
+
 # Preface
 
 Everything we know so far about attack tables in Burning Crusade Classic (BCC). The basic assumption should be that mechanics are [identical to vanilla/classic](https://github.com/magey/classic-warrior/wiki/Attack-table) unless specifically noted here. All the information in this page is derived from testing done on the beta; you can see the results [here](https://github.com/magey/tbc-warrior/issues/1) and in other research issues.
@@ -114,12 +125,12 @@ Rating|Skill|Reduction|Description
 
 Glancing blow formulas are different from vanilla for both chance and damage penalty:
 
-### Glance Chance
+###  1. <a name='GlanceChance'></a>Glance Chance
 ```
 GlanceChance = MAX(0, 6% + (TargetLevel*5 - AttackerSkill) * 1.2%)
 ```
 
-### Glance damage penalty
+###  2. <a name='Glancedamagepenalty'></a>Glance damage penalty
 ```
 SkillDiff = TargetLevel*5 - AttackerSkill
 
