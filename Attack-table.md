@@ -91,6 +91,25 @@ Mob parry chance in table form:
 2|10|6.0%
 3|15|14.0%
 
+# Expertise
+
+Expertise is a new stat introduced in the Burning Crusade which reduces the chance for your attacks to be dodged or parried, unaffected by level or skill/defense differences. Each point of Expertise **skill** reduces dodge/parry chance by 0.25%, and every ~3.9423 Expertise **rating** gives you 1 Expertise **skill**. Note that the conversion from rating to skill is done in whole skill points, meaning that any fractional part is rounded down; e.g. if you have 39 expertise rating which translates to ~9.89270 expertise skill, you will effectively gain only 9 expertise skill from it.
+
+Some interesting expertise values:
+
+Rating|Skill|Reduction|Description
+---:|---:|---:|:---
+4|1|0.25%|Minimum rating for 1 skill
+20|5|1.25%|Racial expertise bonus
+24|6|1.50%|3/3 Defiance
+52|13|3.25%|Dodge cap vs. 73 with racial and 2/2 Weapon Mastery
+60|15|3.75%|Dodge cap vs. 73 with racial and 3/3 Defiance
+71|18|4.50%|Dodge cap vs. 73 with 2/2 Weapon Mastery
+79|20|5.00%|Dodge cap vs. 73 with 3/3 Defiance, full cap vs. 70
+103|26|6.50%|Dodge cap vs. 73
+178|45|11.25%|Parry cap vs. 73 with racial and 3/3 Defiance
+221|56|14.00%|Parry cap vs. 73
+
 # Glance
 
 Glancing blow formulas are different from vanilla for both chance and damage penalty:
