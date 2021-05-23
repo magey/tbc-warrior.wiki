@@ -206,3 +206,14 @@ Skill-diff-based crit modifier in table form:
 Additionally, when fighting +3 level mobs there's a flat **-1.8%** suppression placed on your total crit chance gained from auras. Auras in this context are talents such as Cruelty or Axe Specialization, gear that gives crit rating through `Equip:` effects, buffs that increase you crit rating or chance like Songflower Serenade or Leader of the Pack, and consumables such as Elixir of the Mongoose. It does not include crit gained indirectly through Agility, neither base Agility nor Agility from gear.
 
 If you don't have any crit from auras you are not affected by this, but still affected by the -3% modifier due to skill/defense difference described in the table above. Realistically, you will most likely have at least 2% crit from auras through one of the sources mentioned above even while leveling past level 10 (think 2/5 Cruelty) and certainly at level 70, putting your total crit modifier against +3 level mobs at **-4.8%**.
+
+# Summary
+
+All outcomes combined into one table:
+
+ΔLevel|Miss%|HitCap%|Dodge%|Parry%|Glance%|GlanceDmg|Block%|CritSupp%
+:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:
+0|5.0%|5.0%|5.0%|5.0%|6%|5%|5%|0.0%
+1|5.5%|5.5%|5.5%|5.5%|12%|5%|5%|-1.0%
+2|6.0%|6.0%|6.0%|6.0%|18%|15%|5%|-2.0%
+3|8.0%|9.0%|6.5%|14.0%|24%|25%|5%|-4.8%
