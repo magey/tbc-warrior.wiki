@@ -10,6 +10,7 @@
   * [Glance damage penalty](#2-a-nameglancedamagepenaltyaglance-damage-penalty)
 - [Block](#block)
 - [Critical Strike](#critical-strike)
+- [Summary](#summary)
 
 # Preface
 
