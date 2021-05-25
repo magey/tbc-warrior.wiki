@@ -1,13 +1,14 @@
 ![UnderConstruction](https://user-images.githubusercontent.com/44882404/119238495-38834380-bb4b-11eb-9623-09d7b81b0f96.png)
 
 - [Preface](#preface)
+- [Single roll system](#single-roll-system)
 - [Miss](#miss)
 - [Dodge](#dodge)
 - [Parry](#parry)
 - [Expertise](#expertise)
 - [Glance](#glance)
-  * [Glance Chance](#1-a-nameglancechanceaglance-chance)
-  * [Glance damage penalty](#2-a-nameglancedamagepenaltyaglance-damage-penalty)
+  * [Glance Chance](#1-glance-chance)
+  * [Glance damage penalty](#2-glance-damage-penalty)
 - [Block](#block)
 - [Critical Strike](#critical-strike)
 - [Summary](#summary)
@@ -16,9 +17,37 @@
 
 Everything we know so far about attack tables in Burning Crusade Classic (BCC). The basic assumption should be that mechanics are [identical to vanilla/classic](https://github.com/magey/classic-warrior/wiki/Attack-table) unless specifically noted here. All the information in this page is derived from testing done on the beta; you can see the results [here](https://github.com/magey/tbc-warrior/issues/1) and in other research issues.
 
-The outcome of a melee swing is handled as a [single random roll](https://wowwiki-archive.fandom.com/wiki/Talk:Attack_table?diff=prev&oldid=566045) on the server. The result of that roll is compared against the ranges of every possible outcome to determine which outcome has occurred. The entries in this wiki entry are laid out by their [order of precedence](https://wowwiki-archive.fandom.com/wiki/Attack_table?diff=prev&oldid=347969).
-
 **Note:** Weapon skill no longer exists as a stat you can gain from gear/racial passives, so there is no practical way to increase your weapon skill above your max value of `Level*5`. Additionally, the benefits it used to give to glancing blow damage have been normalized and in BCC your weapon skill is always capped at `Level*5` for the purposes of glancing blow damage.
+
+# Single roll system
+
+The outcome of a melee swing is handled as a [single random roll](https://wowwiki-archive.fandom.com/wiki/Talk:Attack_table?diff=prev&oldid=566045) on the server. The result of that roll is compared against the ranges of every possible outcome to determine which outcome has occurred. Example hypothetical level 70 player vs 73 boss table:
+
+Outcome|Chance|Roll range
+:--|--:|--:
+Miss|8.0%|1 - 80
+Dodge|6.5%|81 - 145
+Parry|14.0%|146 - 285
+Glance|24.0%|286 - 525
+Block|5.0%|526 - 575
+Crit|5.0%|576 - 625
+Hit|37.5%|626 - 1000
+
+In this example, one random roll with a possible range of 1 to 1000 is done on the server. The result of this roll is then compared against the ranges in the table to determine the outcome of the swing. The table is ordered by the precedence of the outcomes, which means that increasing higher precedence outcomes will reduce lower precedence outcomes and eventually push them out of the table completely, to maintain a total range of 1 - 1000. To illustrate this, let's imagine the hypothetical boss uses a Shield Block ability which increases their block chance by 75%; the attack table would then look this like:
+
+Outcome|Chance|Roll range
+:--|--:|--:
+Miss|8.0%|1 - 80
+Dodge|6.5%|81 - 145
+Parry|14.0%|146 - 285
+Glance|24.0%|286 - 525
+Block|47.5%|526 - 1000
+Crit|0.0%| -
+Hit|0.0%| -
+
+Note how block chance has only increased by 42.5%; this is because block's precedence is relatively low and it can only push the outcomes below it to increase its size, which it does by using all the remaining space in the table and pushing the crit and hit outcomes out completely.
+
+**Note:** Melee spells (so called yellow attacks, like Bloodthirst or Mortal Strike) use a different system with multiple parallel rolls. This wiki page is only applicable to the melee swing table (white hits).
 
 # Miss
 
@@ -126,12 +155,16 @@ Rating|Skill|Reduction|Description
 
 Glancing blow formulas are different from vanilla for both chance and damage penalty:
 
-###  1. <a name='GlanceChance'></a>Glance Chance
+###  1. Glance Chance
+
 ```
 GlanceChance = MAX(0, 6% + (TargetLevel*5 - AttackerSkill) * 1.2%)
 ```
 
-###  2. <a name='Glancedamagepenalty'></a>Glance damage penalty
+###  2. Glance damage penalty
+
+The damage penalty is determined with a random roll in a range calculated as follows:
+
 ```
 SkillDiff = TargetLevel*5 - AttackerSkill
 
@@ -142,8 +175,12 @@ If defense minus weapon skill is 11 or more:
 If defense minus weapon skill is 10 or less (this is the old Beaza formula):
     LowEnd = MAX(0.01, MIN(1.3 - 0.05 * SkillDiff, 0.91))
     HighEnd = MAX(0.2, MIN(1.2 - 0.03 * SkillDiff, 0.99))
+```
 
-GlancePenalty = (LowEnd + HighEnd) / 2
+It then averages out over multiple hits to the value:
+
+```
+GlanceAveragePenalty = (LowEnd + HighEnd) / 2
 ```
 
 And in table form:
