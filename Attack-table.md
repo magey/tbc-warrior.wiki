@@ -149,6 +149,7 @@ Rating|Skill|Reduction|Description
 79|20|5.00%|Dodge cap vs. 73 with 3/3 Defiance, full cap vs. 70
 103|26|6.50%|Dodge cap vs. 73
 178|45|11.25%|Parry cap vs. 73 with racial and 3/3 Defiance
+198|50|12.50%|Parry cap vs. 73 with 3/3 Defiance
 221|56|14.00%|Parry cap vs. 73
 
 # Glance
