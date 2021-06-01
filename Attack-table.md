@@ -47,7 +47,7 @@ Hit|0.0%| -
 
 Note how block chance has only increased by 42.5%; this is because block's precedence is relatively low and it can only push the outcomes below it to increase its size, which it does by using all the remaining space in the table and pushing the crit and hit outcomes out completely.
 
-**Note:** Melee spells (so called yellow attacks, like Bloodthirst or Mortal Strike) use a different system with multiple parallel rolls. This wiki page is only applicable to the melee swing table (white hits).
+**Note:** Melee spells (so called yellow attacks, like Bloodthirst or Mortal Strike) use a different roll system / combat table. This wiki page is only applicable to the melee swing table (white hits).
 
 # Miss
 
