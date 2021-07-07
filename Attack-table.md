@@ -1,5 +1,3 @@
-![UnderConstruction](https://user-images.githubusercontent.com/44882404/119238495-38834380-bb4b-11eb-9623-09d7b81b0f96.png)
-
 - [Preface](#preface)
 - [Single roll system](#single-roll-system)
 - [Miss](#miss)
@@ -151,6 +149,8 @@ Rating|Skill|Reduction|Description
 178|45|11.25%|Parry cap vs. 73 with racial and 3/3 Defiance
 198|50|12.50%|Parry cap vs. 73 with 3/3 Defiance
 221|56|14.00%|Parry cap vs. 73
+
+**Note:** The skill values in the table above are the values required *on top* of the other sources of Expertise/-Dodge% listed in the Description column; e.g. if you're an Orc with 2/2 Weapon Mastery you will have 5 Expertise on your character sheet from your racial, Weapon Mastery will not show because it gives straight -Dodge%, and you will need an additional 13 expertise skill for 18 skill total to be dodge capped vs. 73 mobs/bosses.
 
 # Glance
 
