@@ -59,11 +59,11 @@ Mocking Blow|5|0|3.00
 
 ### Devastate
 
-Devastate is the new 41-point talent in the Protection tree in The Burning Crusade. It deals a portion of weapon damage (50%) as an instant attack, does 100 bonus threat, and casts the highest rank of Sunder Armor you know.
-* So long as the target is still building Sunder Armor stacks, the Sunder Armor also applies its threat as usual. In testing, this was either rank 5 Sunder Armor for +261 threat or rank 6 Sunder Armor for +301.5 threat each cast of Devastate.
+Devastate is the new 41-point talent in the Protection tree in The Burning Crusade. It deals a portion of weapon damage (50%) as an instant attack, does 100 bonus threat, and casts the highest rank of Sunder Armor you know. Devastate also deals slightly more damage (+35 @ Rank 3) for each stack of sunder armor on the target.
+* So long as the target is still building Sunder Armor stacks, the Sunder Armor cast also applies its threat as usual. In testing, this was either rank 5 Sunder Armor for +261 threat or rank 6 Sunder Armor for +301.5 threat each cast of Devastate.
 * Weapons that can proc on-hit effects have two chances to proc on each cast of Devastate.
 * If the target already has Five sunder armor stacks, casting Devastate will refresh the duration of Sunder Armor but will not cause Sunder Armor threat.
-* If the target is under the effect of Improved Expose Armor (expose armor effect > sunder armor effect), Devastate can still be cast. It will deal damage and do its bonus threat (**+100**), but will not cast Sunder Armor nor do any Sunder Armor threat.
+* If the target is under the effect of Improved Expose Armor (expose armor effect > sunder armor effect), Devastate can still be cast. It will deal damage and do its bonus threat (**+100**), but will not cast Sunder Armor nor do any Sunder Armor threat. 
 
 At level 70, casting rank 3 Devastate into a target that has between zero and four Sunder Armor stacks will deal its damage plus (100+301.5=) **401.5** threat.
 
