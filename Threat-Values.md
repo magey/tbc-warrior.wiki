@@ -96,7 +96,7 @@ The proc from Thunderfury, Blessed Blade of the Windseeker was similarly [tested
 
 * **300** single-target nature damage (270 in Defensive Stance). In BCC, this damage has a 0.5x threat multiplier. *(This was a 1.0x multiplier in Classic)*
 * Single-target attack speed slow causes **0** additional threat to the main target. *(This caused 126 threat in Classic)*
-* AoE nature resistance reduction debuff causes **63** additional threat to each target in range. *(This caused 126 threat in Classic)*
+* AoE nature resistance reduction debuff causes **63** additional threat to each target in range (up to four targets). *(This caused 126 threat in Classic)*
 
 All components are affected by stance and other multipliers and total ((300x0.5)+0+63=) **213** threat before stance modifiers. This is a significant nerf from Classic where this total was ((300x1.0)+126+126=) 552 threat before modifiers, an approximately 60% nerf to the proc threat of Thunderfury in BCC.
 
